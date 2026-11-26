@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "hayayos-a887c"
+  },
+  "targets": {
+    "hayayos-a887c": {
+      "hosting": [
+        "hayayos-a887c"
+      ]
+    }
+  }
+}
