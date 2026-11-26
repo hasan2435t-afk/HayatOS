@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "777534807196",
+    "project_id": "hayayos-a887c",
+    "storage_bucket": "hayayos-a887c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777534807196:android:36685187f4fdfcdde2a159",
+        "android_client_info": {
+          "package_name": "com.hayatos.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "777534807196-qqep793ojagljoq7dbaejlcm9fi5oj37.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFHHKQyhaTWPkhwlHNMlrbWFsJ0LCxnBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "777534807196-qqep793ojagljoq7dbaejlcm9fi5oj37.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

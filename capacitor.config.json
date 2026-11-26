@@ -1,5 +1,13 @@
 {
   "appId": "com.hayatos.app",
   "appName": "HayatOS",
-  "webDir": "public"
+  "webDir": "public",
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": true,
+      "providers": [
+        "google.com"
+      ]
+    }
+  }
 }
